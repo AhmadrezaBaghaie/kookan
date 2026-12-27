@@ -1,0 +1,3206 @@
+{
+  "dastgahs": [
+    {
+      "id": "shoor",
+      "name": "Shoor",
+      "fa": "شور",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "bSi bMi bLa kRe",
+          "parent": "Shoor Do",
+          "degree": 1,
+          "start": "Do",
+          "intervals": "3344244",
+          "shahed": "1 Do",
+          "temp": "-",
+          "final": "1 Do",
+          "variable": "-",
+          "img": "notation/6a6dad5b05.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            }
+          ],
+          "id": "shoor-do"
+        },
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 2,
+          "staff": "bSi kMi",
+          "parent": "Shoor Re",
+          "degree": 1,
+          "start": "Re",
+          "intervals": "3344244",
+          "shahed": "1 Re",
+          "temp": "-",
+          "final": "1 Re",
+          "variable": "-",
+          "img": "notation/98f21f671a.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            }
+          ],
+          "id": "shoor-re"
+        },
+        {
+          "mode": "Mi",
+          "modeFa": "می",
+          "order": 3,
+          "staff": "sFa",
+          "parent": "Shoor Mi",
+          "degree": 1,
+          "start": "Mi",
+          "intervals": "3344244",
+          "shahed": "1 Mi",
+          "temp": "-",
+          "final": "1 Mi",
+          "variable": "-",
+          "img": "notation/12c9bc3ffa.png",
+          "tunings": [
+            {
+              "tuning": "Do La Mi Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Mi Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "L",
+              "pop": 2,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol La Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "shoor-mi"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "bSi bMi kLa",
+          "parent": "Shoor Sol",
+          "degree": 1,
+          "start": "Sol8",
+          "intervals": "3344244",
+          "shahed": "1 Sol",
+          "temp": "-",
+          "final": "1 Sol",
+          "variable": "-",
+          "img": "notation/8d9945f66c.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Do Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 5,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Fa Sol",
+              "notes": [
+                "Do",
+                "Sol",
+                "Fa",
+                "Sol"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "shoor-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 6,
+          "staff": "kSi",
+          "parent": "Shoor La",
+          "degree": 1,
+          "start": "La8",
+          "intervals": "3344244",
+          "shahed": "1 La",
+          "temp": "-",
+          "final": "1 La",
+          "variable": "-",
+          "img": "notation/6c55b3e519.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol La Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 7,
+              "common": false
+            }
+          ],
+          "id": "shoor-la"
+        }
+      ]
+    },
+    {
+      "id": "abuata",
+      "name": "Abuata",
+      "fa": "ابوعطا",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "bSi bMi kLa",
+          "parent": "Shoor Sol",
+          "degree": 4,
+          "start": "Sol8",
+          "intervals": "3344244",
+          "shahed": "4 Do",
+          "temp": "2 kLa",
+          "final": "1 Sol8",
+          "variable": "-",
+          "img": "notation/8d62e6d08f.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Do Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 5,
+              "common": false
+            }
+          ],
+          "id": "abuata-do"
+        },
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 2,
+          "staff": "kSi",
+          "parent": "Shoor La",
+          "degree": 4,
+          "start": "La8",
+          "intervals": "3344244",
+          "shahed": "4 Re",
+          "temp": "2 kSi",
+          "final": "1 La8",
+          "variable": "-",
+          "img": "notation/1541ae33af.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            }
+          ],
+          "id": "abuata-re"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi bMi bLa kRe",
+          "parent": "Shoor Do",
+          "degree": 4,
+          "start": "Do",
+          "intervals": "3344244",
+          "shahed": "4 Fa",
+          "temp": "2 kRe",
+          "final": "1 Do",
+          "variable": "-",
+          "img": "notation/dd363ff22d.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            }
+          ],
+          "id": "abuata-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "bSi kMi",
+          "parent": "Shoor Re",
+          "degree": 4,
+          "start": "Re",
+          "intervals": "3344244",
+          "shahed": "4 Sol",
+          "temp": "2 kMi",
+          "final": "1 Re",
+          "variable": "-",
+          "img": "notation/e14caf5063.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Do Sol Fa kMi Re",
+              "notes": [
+                "Do",
+                "Do",
+                "Sol",
+                "Fa",
+                "kMi",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "abuata-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 6,
+          "staff": "sFa",
+          "parent": "Shoor Mi",
+          "degree": 4,
+          "start": "Mi",
+          "intervals": "3344244",
+          "shahed": "4 La",
+          "temp": "2 sFa",
+          "final": "1 Mi",
+          "variable": "-",
+          "img": "notation/ef8de4150e.png",
+          "tunings": [
+            {
+              "tuning": "Do La Mi Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Si Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Si",
+                "Mi"
+              ],
+              "rl": "L",
+              "pop": 5,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol sFa Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "sFa",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "abuata-la"
+        }
+      ]
+    },
+    {
+      "id": "dashti",
+      "name": "Dashti",
+      "fa": "دشتی",
+      "modes": [
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 2,
+          "staff": "bSi bMi kLa",
+          "parent": "Shoor Sol",
+          "degree": 5,
+          "start": "Sol8",
+          "intervals": "3344244",
+          "shahed": "5 Re",
+          "temp": "3 bSi",
+          "final": "1 Sol8",
+          "variable": "5 Re",
+          "img": "notation/9c836c6125.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 12,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Do Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 5,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol bSi Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "bSi",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do bSi Re Sol",
+              "notes": [
+                "Do",
+                "bSi",
+                "Re",
+                "Sol"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "dashti-re"
+        },
+        {
+          "mode": "Mi",
+          "modeFa": "می",
+          "order": 3,
+          "staff": "kSi",
+          "parent": "Shoor La",
+          "degree": 5,
+          "start": "La8",
+          "intervals": "3344244",
+          "shahed": "5 Mi",
+          "temp": "3 Do",
+          "final": "1 La8",
+          "variable": "5 Mi",
+          "img": "notation/0221cfcb46.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol La Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 7,
+              "common": true
+            },
+            {
+              "tuning": "Do La Mi Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do La Do Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Do",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "dashti-mi"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "bSi bMi bLa kRe",
+          "parent": "Shoor Do",
+          "degree": 5,
+          "start": "Do",
+          "intervals": "3344244",
+          "shahed": "5 Sol",
+          "temp": "3 bMi",
+          "final": "1 Do",
+          "variable": "5 Sol",
+          "img": "notation/d840ca9271.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 12,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa Sol Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Sol",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol bMi Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "bMi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Do bSi Sol bMi Do",
+              "notes": [
+                "Do",
+                "Do",
+                "bSi",
+                "Sol",
+                "bMi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Do Sol bMi bMi Do",
+              "notes": [
+                "Do",
+                "Do",
+                "Sol",
+                "bMi",
+                "bMi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Do Sol Fa bMi Do",
+              "notes": [
+                "Do",
+                "Do",
+                "Sol",
+                "Fa",
+                "bMi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa bMi Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "bMi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa Sol bMi",
+              "notes": [
+                "Do",
+                "Fa",
+                "Sol",
+                "bMi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "dashti-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 6,
+          "staff": "bSi kMi",
+          "parent": "Shoor Re",
+          "degree": 5,
+          "start": "Re",
+          "intervals": "3344244",
+          "shahed": "5 La",
+          "temp": "3 Fa",
+          "final": "1 Re",
+          "variable": "5 La",
+          "img": "notation/889944cdb6.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol La Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa La Re",
+              "notes": [
+                "Do",
+                "Fa",
+                "La",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa Re Re",
+              "notes": [
+                "Do",
+                "Fa",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Fa Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Fa",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "dashti-la"
+        },
+        {
+          "mode": "Si",
+          "modeFa": "سی",
+          "order": 7,
+          "staff": "sFa",
+          "parent": "Shoor Mi",
+          "degree": 5,
+          "start": "Mi",
+          "intervals": "3344244",
+          "shahed": "5 Si",
+          "temp": "3 Sol",
+          "final": "1 Mi",
+          "variable": "5 Si",
+          "img": "notation/8ece38c3e3.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Si Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Si",
+                "Mi"
+              ],
+              "rl": "L",
+              "pop": 5,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol La Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Mi Si Si",
+              "notes": [
+                "Do",
+                "Mi",
+                "Si",
+                "Si"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "dashti-si"
+        }
+      ]
+    },
+    {
+      "id": "afshari",
+      "name": "Afshari",
+      "fa": "افشاری",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "bSi bMi kLa",
+          "parent": "Shoor Sol",
+          "degree": 4,
+          "start": "Fa8",
+          "intervals": "4334424",
+          "shahed": "5 Do",
+          "temp": "3 kLa",
+          "final": "1 Fa, 2 Sol, 5 Do",
+          "variable": "6 Re",
+          "img": "notation/898b7cb557.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 13,
+              "common": true
+            }
+          ],
+          "id": "afshari-do"
+        },
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 2,
+          "staff": "kSi",
+          "parent": "Shoor La",
+          "degree": 4,
+          "start": "Sol8",
+          "intervals": "4334424",
+          "shahed": "5 Re",
+          "temp": "3 kSi",
+          "final": "1 Sol, 5 Re",
+          "variable": "6 Mi",
+          "img": "notation/b226fa413c.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol La Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa La Re",
+              "notes": [
+                "Do",
+                "Fa",
+                "La",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol kSi Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "kSi",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Sol Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Sol",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "afshari-re"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi bMi bLa kRe",
+          "parent": "Shoor Do",
+          "degree": 4,
+          "start": "bSi8",
+          "intervals": "4334424",
+          "shahed": "5 Fa",
+          "temp": "3 kRe",
+          "final": "1 bSi, 5 Fa",
+          "variable": "6 Sol",
+          "img": "notation/9d1b86c823.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do bLa Do Fa",
+              "notes": [
+                "Do",
+                "bLa",
+                "Do",
+                "Fa"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa bSi bSi",
+              "notes": [
+                "Do",
+                "Fa",
+                "bSi",
+                "bSi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "afshari-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "bSi kMi",
+          "parent": "Shoor Re",
+          "degree": 4,
+          "start": "Do",
+          "intervals": "4334424",
+          "shahed": "5 Sol",
+          "temp": "3 kMi",
+          "final": "1 Do, 5 Sol",
+          "variable": "6 La",
+          "img": "notation/b9155d2474.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 12,
+              "common": true
+            }
+          ],
+          "id": "afshari-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 6,
+          "staff": "sFa",
+          "parent": "Shoor Mi",
+          "degree": 4,
+          "start": "Re",
+          "intervals": "4334424",
+          "shahed": "5 La",
+          "temp": "3 sFa",
+          "final": "1 Re, 5 La",
+          "variable": "6 Si",
+          "img": "notation/a37f9f08a4.png",
+          "tunings": [
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol La Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 7,
+              "common": true
+            },
+            {
+              "tuning": "Do La Mi Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            }
+          ],
+          "id": "afshari-la"
+        }
+      ]
+    },
+    {
+      "id": "bayat-tork",
+      "name": "Bayat Tork",
+      "fa": "بیات ترک",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "kSi",
+          "parent": "Shoor La",
+          "degree": 3,
+          "start": "La8",
+          "intervals": "3344244",
+          "shahed": "3 Do",
+          "temp": "-",
+          "final": "1 La, 3 Do",
+          "variable": "-",
+          "img": "notation/9f331ed868.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol La Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "bayat-tork-do"
+        },
+        {
+          "mode": "bMi",
+          "modeFa": "می بمل",
+          "order": 3,
+          "staff": "bSi bMi bLa kRe",
+          "parent": "Shoor Do",
+          "degree": 3,
+          "start": "Do",
+          "intervals": "3344244",
+          "shahed": "3 bMi",
+          "temp": "-",
+          "final": "1 Do, 3 bMi",
+          "variable": "-",
+          "img": "notation/c8c5369513.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa bSi bMi",
+              "notes": [
+                "Do",
+                "Fa",
+                "bSi",
+                "bMi"
+              ],
+              "rl": "L",
+              "pop": 3,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol bSi bMi",
+              "notes": [
+                "Do",
+                "Sol",
+                "bSi",
+                "bMi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa bMi bMi",
+              "notes": [
+                "Do",
+                "Fa",
+                "bMi",
+                "bMi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "bayat-tork-bmi"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi kMi",
+          "parent": "Shoor Re",
+          "degree": 3,
+          "start": "Re",
+          "intervals": "3344244",
+          "shahed": "3 Fa",
+          "temp": "-",
+          "final": "1 Re, 3 Fa",
+          "variable": "-",
+          "img": "notation/5ae1434e8b.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do La Fa Fa",
+              "notes": [
+                "Do",
+                "La",
+                "Fa",
+                "Fa"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Do Fa kMi Re Do",
+              "notes": [
+                "Do",
+                "Do",
+                "Fa",
+                "kMi",
+                "Re",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "bayat-tork-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "sFa",
+          "parent": "Shoor Mi",
+          "degree": 3,
+          "start": "Mi",
+          "intervals": "3344244",
+          "shahed": "3 Sol",
+          "temp": "-",
+          "final": "1 Mi, 3 Sol",
+          "variable": "-",
+          "img": "notation/21469062d7.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            }
+          ],
+          "id": "bayat-tork-sol"
+        },
+        {
+          "mode": "bSi",
+          "modeFa": "سی بمل",
+          "order": 7,
+          "staff": "bSi bMi kLa",
+          "parent": "Shoor Sol",
+          "degree": 3,
+          "start": "Sol8",
+          "intervals": "3344244",
+          "shahed": "3 bSi",
+          "temp": "-",
+          "final": "1 Sol, 3 bSi",
+          "variable": "-",
+          "img": "notation/cbb1c73b4d.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol bSi Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "bSi",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 3,
+              "common": true
+            }
+          ],
+          "id": "bayat-tork-bsi"
+        }
+      ]
+    },
+    {
+      "id": "homayoun",
+      "name": "Homayoun",
+      "fa": "همایون",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 2,
+          "staff": "bSi bLa kRe",
+          "parent": "Homayoun Do",
+          "degree": 1,
+          "start": "Do8",
+          "intervals": "3524244",
+          "shahed": "2 kRe",
+          "temp": "-",
+          "final": "1 Do8",
+          "variable": "-",
+          "img": "notation/a25a426406.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do bSi kRe kRe",
+              "notes": [
+                "Do",
+                "bSi",
+                "kRe",
+                "kRe"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa kRe kRe",
+              "notes": [
+                "Do",
+                "Fa",
+                "kRe",
+                "kRe"
+              ],
+              "rl": "L",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "homayoun-do"
+        },
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 3,
+          "staff": "bSi kMi dFa",
+          "parent": "Homayoun Re",
+          "degree": 1,
+          "start": "Re",
+          "intervals": "3524244",
+          "shahed": "2 kMi",
+          "temp": "-",
+          "final": "1 Re",
+          "variable": "-",
+          "img": "notation/06e8fe4f34.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Do kMi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "kMi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "homayoun-re"
+        },
+        {
+          "mode": "Mi",
+          "modeFa": "می",
+          "order": 4,
+          "staff": "sFa dSol",
+          "parent": "Homayoun Mi",
+          "degree": 1,
+          "start": "Mi",
+          "intervals": "3524244",
+          "shahed": "2 sFa",
+          "temp": "-",
+          "final": "1 Mi",
+          "variable": "-",
+          "img": "notation/44783dcbb9.png",
+          "tunings": [
+            {
+              "tuning": "Do La Mi Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Si Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Si",
+                "Mi"
+              ],
+              "rl": "L",
+              "pop": 5,
+              "common": true
+            }
+          ],
+          "id": "homayoun-mi"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 6,
+          "staff": "bMi kLa",
+          "parent": "Homayoun Sol",
+          "degree": 1,
+          "start": "Sol8",
+          "intervals": "3524244",
+          "shahed": "2 kLa",
+          "temp": "-",
+          "final": "1 Sol8",
+          "variable": "-",
+          "img": "notation/9f0d4f8513.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol kLa Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "kLa",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Do kLa Sol Fa Mi",
+              "notes": [
+                "Do",
+                "Do",
+                "kLa",
+                "Sol",
+                "Fa",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa kLa Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "kLa",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa kLa kLa",
+              "notes": [
+                "Do",
+                "Fa",
+                "kLa",
+                "kLa"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol kLa kLa",
+              "notes": [
+                "Do",
+                "Sol",
+                "kLa",
+                "kLa"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "homayoun-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 7,
+          "staff": "kSi dDo",
+          "parent": "Homayoun La",
+          "degree": 1,
+          "start": "La8",
+          "intervals": "3524244",
+          "shahed": "2 kSi",
+          "temp": "-",
+          "final": "1 La8",
+          "variable": "-",
+          "img": "notation/6ddee0e501.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol La Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "La",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol kSi Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "kSi",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol kSi kSi",
+              "notes": [
+                "Do",
+                "Sol",
+                "kSi",
+                "kSi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "homayoun-la"
+        }
+      ]
+    },
+    {
+      "id": "segah",
+      "name": "Segah",
+      "fa": "سه‌گاه",
+      "modes": [
+        {
+          "mode": "kRe",
+          "modeFa": "ر کرن",
+          "order": 2,
+          "staff": "bSi bMi bLa kRe kSol",
+          "parent": "Segah kRe",
+          "degree": 1,
+          "start": "bSi8",
+          "intervals": "4334334",
+          "shahed": "3 kRe",
+          "temp": "-",
+          "final": "3 kRe",
+          "variable": "-",
+          "img": "notation/3291d16314.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa bSi kRe",
+              "notes": [
+                "Do",
+                "Fa",
+                "bSi",
+                "kRe"
+              ],
+              "rl": "L",
+              "pop": 1,
+              "common": true
+            },
+            {
+              "tuning": "Do Fa bMi kRe",
+              "notes": [
+                "Do",
+                "Fa",
+                "bMi",
+                "kRe"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "segah-kre"
+        },
+        {
+          "mode": "kMi",
+          "modeFa": "می کرن",
+          "order": 3,
+          "staff": "bSi kMi kLa",
+          "parent": "Segah kMi",
+          "degree": 1,
+          "start": "Do",
+          "intervals": "4334334",
+          "shahed": "3 kMi",
+          "temp": "-",
+          "final": "3 kMi",
+          "variable": "-",
+          "img": "notation/5f23f1b501.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol kMi kMi",
+              "notes": [
+                "Do",
+                "Sol",
+                "kMi",
+                "kMi"
+              ],
+              "rl": "L",
+              "pop": 2,
+              "common": true
+            },
+            {
+              "tuning": "Do Do Sol Fa kMi Do",
+              "notes": [
+                "Do",
+                "Do",
+                "Sol",
+                "Fa",
+                "kMi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do kLa kMi kMi",
+              "notes": [
+                "Do",
+                "kLa",
+                "kMi",
+                "kMi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Fa kMi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Fa",
+                "kMi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "segah-kmi"
+        },
+        {
+          "mode": "sFa",
+          "modeFa": "فا سری",
+          "order": 4,
+          "staff": "sFa kSi",
+          "parent": "Segah sFa",
+          "degree": 1,
+          "start": "Re",
+          "intervals": "4334334",
+          "shahed": "3 sFa",
+          "temp": "-",
+          "final": "3 sFa",
+          "variable": "-",
+          "img": "notation/fd4a5900ca.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol sFa Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "sFa",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 1,
+              "common": true
+            }
+          ],
+          "id": "segah-sfa"
+        },
+        {
+          "mode": "kLa",
+          "modeFa": "لا کرن",
+          "order": 6,
+          "staff": "bSi bMi kLa kRe",
+          "parent": "Segah kLa",
+          "degree": 1,
+          "start": "Fa8",
+          "intervals": "4334334",
+          "shahed": "3 kLa",
+          "temp": "-",
+          "final": "3 kLa",
+          "variable": "-",
+          "img": "notation/f766c4145f.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 13,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol kLa Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "kLa",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 2,
+              "common": true
+            },
+            {
+              "tuning": "Do Fa kLa kMi",
+              "notes": [
+                "Do",
+                "Fa",
+                "kLa",
+                "kMi"
+              ],
+              "rl": "R",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "segah-kla"
+        },
+        {
+          "mode": "kSi",
+          "modeFa": "سی کرن",
+          "order": 7,
+          "staff": "kSi kMi",
+          "parent": "Segah kSi",
+          "degree": 1,
+          "start": "Sol8",
+          "intervals": "4334334",
+          "shahed": "3 kSi",
+          "temp": "-",
+          "final": "3 kSi",
+          "variable": "-",
+          "img": "notation/2822a61659.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol kSi Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "kSi",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol kSi kSi",
+              "notes": [
+                "Do",
+                "Sol",
+                "kSi",
+                "kSi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "segah-ksi"
+        }
+      ]
+    },
+    {
+      "id": "chahargah",
+      "name": "Chahargah",
+      "fa": "چهارگاه",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "kLa kRe",
+          "parent": "Chahargah Do",
+          "degree": 1,
+          "start": "Sol8",
+          "intervals": "3523524",
+          "shahed": "4 Do",
+          "temp": "-",
+          "final": "4 Do",
+          "variable": "-",
+          "img": "notation/4cde117c9f.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Mi Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Mi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Do Fa Mi kRe Do",
+              "notes": [
+                "Do",
+                "Do",
+                "Fa",
+                "Mi",
+                "kRe",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Do kLa Sol Mi Do",
+              "notes": [
+                "Do",
+                "Do",
+                "kLa",
+                "Sol",
+                "Mi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "chahargah-do"
+        },
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 2,
+          "staff": "dFa dDo kSi kMi",
+          "parent": "Chahargah Re",
+          "degree": 1,
+          "start": "La8",
+          "intervals": "3523524",
+          "shahed": "4 Re",
+          "temp": "-",
+          "final": "4 Re",
+          "variable": "-",
+          "img": "notation/5905c46b24.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            }
+          ],
+          "id": "chahargah-re"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi kRe kSol",
+          "parent": "Chahargah Fa",
+          "degree": 1,
+          "start": "Do8",
+          "intervals": "3523524",
+          "shahed": "4 Fa",
+          "temp": "-",
+          "final": "4 Fa",
+          "variable": "-",
+          "img": "notation/8ebf3b3156.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do La Fa Fa",
+              "notes": [
+                "Do",
+                "La",
+                "Fa",
+                "Fa"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Do kSol Fa kRe Mi",
+              "notes": [
+                "Do",
+                "Do",
+                "kSol",
+                "Fa",
+                "kRe",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Do kSol Fa La kRe",
+              "notes": [
+                "Do",
+                "Do",
+                "kSol",
+                "Fa",
+                "La",
+                "kRe"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "chahargah-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "dFa kMi kLa",
+          "parent": "Chahargah Sol",
+          "degree": 1,
+          "start": "Re8",
+          "intervals": "3523524",
+          "shahed": "4 Sol",
+          "temp": "-",
+          "final": "4 Sol",
+          "variable": "-",
+          "img": "notation/e4ee49373f.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol kMi kMi",
+              "notes": [
+                "Do",
+                "Sol",
+                "kMi",
+                "kMi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol kLa Si",
+              "notes": [
+                "Do",
+                "Sol",
+                "kLa",
+                "Si"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "chahargah-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 6,
+          "staff": "dDo dSol sFa kSi",
+          "parent": "Chahargah La",
+          "degree": 1,
+          "start": "Mi8",
+          "intervals": "3523524",
+          "shahed": "4 La",
+          "temp": "-",
+          "final": "4 La",
+          "variable": "-",
+          "img": "notation/25d21c556c.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do La Mi Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do sFa La Mi",
+              "notes": [
+                "Do",
+                "sFa",
+                "La",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "chahargah-la"
+        }
+      ]
+    },
+    {
+      "id": "mahoor",
+      "name": "Mahoor",
+      "fa": "ماهور",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "-",
+          "parent": "Mahoor Do",
+          "degree": 1,
+          "start": "Sol",
+          "intervals": "4424424",
+          "shahed": "4 Do",
+          "temp": "-",
+          "final": "4 Do",
+          "variable": "-",
+          "img": "notation/c0fa838c9f.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Mi Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Mi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Mi Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Do Sol Fa Mi Do",
+              "notes": [
+                "Do",
+                "Do",
+                "Sol",
+                "Fa",
+                "Mi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "mahoor-do"
+        },
+        {
+          "mode": "bMi",
+          "modeFa": "می بمل",
+          "order": 3,
+          "staff": "bSi bMi bLa",
+          "parent": "Mahoor bMi",
+          "degree": 1,
+          "start": "bSi8",
+          "intervals": "4424424",
+          "shahed": "4 bMi",
+          "temp": "-",
+          "final": "4 bMi",
+          "variable": "-",
+          "img": "notation/7db6fd75cf.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa bSi bMi",
+              "notes": [
+                "Do",
+                "Fa",
+                "bSi",
+                "bMi"
+              ],
+              "rl": "L",
+              "pop": 3,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol bSi bMi",
+              "notes": [
+                "Do",
+                "Sol",
+                "bSi",
+                "bMi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do bMi Sol bSi",
+              "notes": [
+                "Do",
+                "bMi",
+                "Sol",
+                "bSi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do bSi bMi Sol",
+              "notes": [
+                "Do",
+                "bSi",
+                "bMi",
+                "Sol"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol bMi bSi",
+              "notes": [
+                "Do",
+                "Sol",
+                "bMi",
+                "bSi"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "mahoor-bmi"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi",
+          "parent": "Mahoor Fa",
+          "degree": 1,
+          "start": "Do8",
+          "intervals": "4424424",
+          "shahed": "4 Fa",
+          "temp": "-",
+          "final": "4 Fa",
+          "variable": "-",
+          "img": "notation/ff164ded9a.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Do Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 5,
+              "common": false
+            },
+            {
+              "tuning": "Do La Fa Fa",
+              "notes": [
+                "Do",
+                "La",
+                "Fa",
+                "Fa"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do La Fa Do",
+              "notes": [
+                "Do",
+                "La",
+                "Fa",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "mahoor-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "dFa",
+          "parent": "Mahoor Sol",
+          "degree": 1,
+          "start": "Re8",
+          "intervals": "4424424",
+          "shahed": "4 Sol",
+          "temp": "-",
+          "final": "4 Sol",
+          "variable": "-",
+          "img": "notation/62f783c111.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Sol Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Sol",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Do Sol dFa Mi Re",
+              "notes": [
+                "Do",
+                "Do",
+                "Sol",
+                "dFa",
+                "Mi",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Si Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Si",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "mahoor-sol"
+        },
+        {
+          "mode": "bSi",
+          "modeFa": "سی بمل",
+          "order": 7,
+          "staff": "bSi bMi",
+          "parent": "Mahoor bSi",
+          "degree": 1,
+          "start": "Fa8",
+          "intervals": "4424424",
+          "shahed": "4 bSi",
+          "temp": "-",
+          "final": "4 bSi",
+          "variable": "-",
+          "img": "notation/937453ad44.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol bSi Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "bSi",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 2,
+              "common": true
+            },
+            {
+              "tuning": "Do Fa bSi bSi",
+              "notes": [
+                "Do",
+                "Fa",
+                "bSi",
+                "bSi"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa bSi Re",
+              "notes": [
+                "Do",
+                "Fa",
+                "bSi",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "mahoor-bsi"
+        }
+      ]
+    },
+    {
+      "id": "esfahan",
+      "name": "Esfahan",
+      "fa": "اصفهان",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "bMi kLa",
+          "parent": "Homayoun Sol",
+          "degree": 4,
+          "start": "Sol8",
+          "intervals": "3524244",
+          "shahed": "4 Do",
+          "temp": "2 kLa",
+          "final": "4 Do",
+          "variable": "-",
+          "img": "notation/f7745d0337.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do bMi Sol Do",
+              "notes": [
+                "Do",
+                "bMi",
+                "Sol",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "esfahan-do"
+        },
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 2,
+          "staff": "kSi dDo",
+          "parent": "Homayoun La",
+          "degree": 4,
+          "start": "La8",
+          "intervals": "3524244",
+          "shahed": "4 Re",
+          "temp": "2 kSi",
+          "final": "4 Re",
+          "variable": "-",
+          "img": "notation/e9a09ef394.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa La Re",
+              "notes": [
+                "Do",
+                "Fa",
+                "La",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Fa Re Re",
+              "notes": [
+                "Do",
+                "Fa",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "esfahan-re"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi bLa kRe",
+          "parent": "Homayoun Do",
+          "degree": 4,
+          "start": "Do",
+          "intervals": "3524244",
+          "shahed": "4 Fa",
+          "temp": "2 kRe",
+          "final": "4 Fa",
+          "variable": "-",
+          "img": "notation/17a82c09f9.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do bLa Do Fa",
+              "notes": [
+                "Do",
+                "bLa",
+                "Do",
+                "Fa"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            }
+          ],
+          "id": "esfahan-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "bSi kMi dFa",
+          "parent": "Homayoun Re",
+          "degree": 4,
+          "start": "Re",
+          "intervals": "3524244",
+          "shahed": "4 Sol",
+          "temp": "2 kMi",
+          "final": "4 Sol",
+          "variable": "-",
+          "img": "notation/d46c0a6211.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol bSi Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "bSi",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "esfahan-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 6,
+          "staff": "sFa dSol",
+          "parent": "Homayoun Mi",
+          "degree": 4,
+          "start": "Mi",
+          "intervals": "3524244",
+          "shahed": "4 La",
+          "temp": "2 sFa",
+          "final": "4 La",
+          "variable": "-",
+          "img": "notation/5959930730.png",
+          "tunings": [
+            {
+              "tuning": "Do La Mi Mi",
+              "notes": [
+                "Do",
+                "La",
+                "Mi",
+                "Mi"
+              ],
+              "rl": "-",
+              "pop": 7,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Si Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Si",
+                "Mi"
+              ],
+              "rl": "L",
+              "pop": 5,
+              "common": true
+            }
+          ],
+          "id": "esfahan-la"
+        }
+      ]
+    },
+    {
+      "id": "nava",
+      "name": "Nava",
+      "fa": "نوا",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "bSi bMi kLa",
+          "parent": "Nava Do",
+          "degree": 1,
+          "start": "Sol8",
+          "intervals": "3344244",
+          "shahed": "4 Do",
+          "temp": "-",
+          "final": "4 Do",
+          "variable": "-",
+          "img": "notation/c6a814073a.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 12,
+              "common": true
+            },
+            {
+              "tuning": "Do Sol Do Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 5,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol bMi Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "bMi",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Sol Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Sol",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "nava-do"
+        },
+        {
+          "mode": "Re",
+          "modeFa": "ر",
+          "order": 2,
+          "staff": "kSi",
+          "parent": "Nava Re",
+          "degree": 1,
+          "start": "La8",
+          "intervals": "3344244",
+          "shahed": "4 Re",
+          "temp": "-",
+          "final": "4 Re",
+          "variable": "-",
+          "img": "notation/3c427c2b7d.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            }
+          ],
+          "id": "nava-re"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi bMi bLa kRe",
+          "parent": "Nava Fa",
+          "degree": 1,
+          "start": "Do",
+          "intervals": "3344244",
+          "shahed": "4 Fa",
+          "temp": "-",
+          "final": "4 Fa",
+          "variable": "-",
+          "img": "notation/d7894cbf8b.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 13,
+              "common": true
+            },
+            {
+              "tuning": "Do bLa Do Fa",
+              "notes": [
+                "Do",
+                "bLa",
+                "Do",
+                "Fa"
+              ],
+              "rl": "-",
+              "pop": 3,
+              "common": false
+            },
+            {
+              "tuning": "Do Do Fa Sol bMi kRe",
+              "notes": [
+                "Do",
+                "Do",
+                "Fa",
+                "Sol",
+                "bMi",
+                "kRe"
+              ],
+              "rl": "-",
+              "pop": 1,
+              "common": false
+            }
+          ],
+          "id": "nava-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "bSi kMi",
+          "parent": "Nava Sol",
+          "degree": 1,
+          "start": "Re",
+          "intervals": "3344244",
+          "shahed": "4 Sol",
+          "temp": "-",
+          "final": "4 Sol",
+          "variable": "-",
+          "img": "notation/b4931cb926.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "L",
+              "pop": 21,
+              "common": true
+            },
+            {
+              "tuning": "Do Fa Sol Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Sol",
+                "Do"
+              ],
+              "rl": "-",
+              "pop": 2,
+              "common": false
+            }
+          ],
+          "id": "nava-sol"
+        },
+        {
+          "mode": "La",
+          "modeFa": "لا",
+          "order": 6,
+          "staff": "sFa",
+          "parent": "Nava La",
+          "degree": 1,
+          "start": "Mi",
+          "intervals": "3344244",
+          "shahed": "4 La",
+          "temp": "-",
+          "final": "4 La",
+          "variable": "-",
+          "img": "notation/a52595ee28.png",
+          "tunings": [
+            {
+              "tuning": "Do La Re Re",
+              "notes": [
+                "Do",
+                "La",
+                "Re",
+                "Re"
+              ],
+              "rl": "-",
+              "pop": 8,
+              "common": false
+            },
+            {
+              "tuning": "Do Sol Si Mi",
+              "notes": [
+                "Do",
+                "Sol",
+                "Si",
+                "Mi"
+              ],
+              "rl": "L",
+              "pop": 5,
+              "common": true
+            }
+          ],
+          "id": "nava-la"
+        }
+      ]
+    },
+    {
+      "id": "rast-panjgah",
+      "name": "Rast Panjgah",
+      "fa": "راست‌پنجگاه",
+      "modes": [
+        {
+          "mode": "Do",
+          "modeFa": "دو",
+          "order": 1,
+          "staff": "-",
+          "parent": "Rast Panjgah Do",
+          "degree": 1,
+          "start": "Sol",
+          "intervals": "4424424",
+          "shahed": "4 Do",
+          "temp": "-",
+          "final": "4 Do",
+          "variable": "-",
+          "img": "notation/c0fa838c9f.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Do Do",
+              "notes": [
+                "Do",
+                "Sol",
+                "Do",
+                "Do"
+              ],
+              "rl": "L",
+              "pop": 12,
+              "common": true
+            }
+          ],
+          "id": "rast-panjgah-do"
+        },
+        {
+          "mode": "bMi",
+          "modeFa": "می بمل",
+          "order": 3,
+          "staff": "bSi bMi bLa",
+          "parent": "Rast Panjgah bMi",
+          "degree": 1,
+          "start": "bSi8",
+          "intervals": "4424424",
+          "shahed": "4 bMi",
+          "temp": "-",
+          "final": "4 bMi",
+          "variable": "-",
+          "img": "notation/7db6fd75cf.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa bSi bMi",
+              "notes": [
+                "Do",
+                "Fa",
+                "bSi",
+                "bMi"
+              ],
+              "rl": "L",
+              "pop": 3,
+              "common": true
+            }
+          ],
+          "id": "rast-panjgah-bmi"
+        },
+        {
+          "mode": "Fa",
+          "modeFa": "فا",
+          "order": 4,
+          "staff": "bSi",
+          "parent": "Rast Panjgah Fa",
+          "degree": 1,
+          "start": "Do8",
+          "intervals": "4424424",
+          "shahed": "4 Fa",
+          "temp": "-",
+          "final": "4 Fa",
+          "variable": "-",
+          "img": "notation/ff164ded9a.png",
+          "tunings": [
+            {
+              "tuning": "Do Fa Do Do",
+              "notes": [
+                "Do",
+                "Fa",
+                "Do",
+                "Do"
+              ],
+              "rl": "R",
+              "pop": 13,
+              "common": true
+            }
+          ],
+          "id": "rast-panjgah-fa"
+        },
+        {
+          "mode": "Sol",
+          "modeFa": "سل",
+          "order": 5,
+          "staff": "dFa",
+          "parent": "Rast Panjgah Sol",
+          "degree": 1,
+          "start": "Re8",
+          "intervals": "4424424",
+          "shahed": "4 Sol",
+          "temp": "-",
+          "final": "4 Sol",
+          "variable": "-",
+          "img": "notation/62f783c111.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol Re Re",
+              "notes": [
+                "Do",
+                "Sol",
+                "Re",
+                "Re"
+              ],
+              "rl": "R",
+              "pop": 21,
+              "common": true
+            }
+          ],
+          "id": "rast-panjgah-sol"
+        },
+        {
+          "mode": "bSi",
+          "modeFa": "سی بمل",
+          "order": 7,
+          "staff": "bSi bMi",
+          "parent": "Rast Panjgah bSi",
+          "degree": 1,
+          "start": "Fa8",
+          "intervals": "4424424",
+          "shahed": "4 bSi",
+          "temp": "-",
+          "final": "4 bSi",
+          "variable": "-",
+          "img": "notation/937453ad44.png",
+          "tunings": [
+            {
+              "tuning": "Do Sol bSi Fa",
+              "notes": [
+                "Do",
+                "Sol",
+                "bSi",
+                "Fa"
+              ],
+              "rl": "R",
+              "pop": 2,
+              "common": true
+            }
+          ],
+          "id": "rast-panjgah-bsi"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "tunings": 167,
+    "modes": 60,
+    "dastgahs": 12,
+    "images": 55
+  }
+}
